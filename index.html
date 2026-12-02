@@ -1,0 +1,64 @@
+</head>
+<body>
+  <h2>اهلا بكم في صفحتنا</h2>
+  <button onclick="sayhello()>"اهلا </button>
+  <br><br>
+  <input type="number"id="score"placeholder="enter you grade form100">
+   <button onclick="checkresult() ">اضغط للنتيجه</button>
+   <p id="result">result</p>
+
+  <script>
+      function sayhello(){
+        alert(" (هلا بالجميع في صفحه المميزه) "
+  }
+              
+
+function checkresult(){
+    let degree=Number(document.getElementById("score").value);
+  if(degree>50){
+      document.getElementById("result").innerText=" مبروك نجحت "
+ }else{
+     document.getElementById("result").innerText=" للاسف لم تنجح "
+}      
+}
+   </script>
+</body>
+</html>
+
+
+      
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
